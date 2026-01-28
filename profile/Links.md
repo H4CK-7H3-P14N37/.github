@@ -13,6 +13,8 @@
 - [urban-dictionary-word-list](https://github.com/mattbierner/urban-dictionary-word-list)
 - [rephraser](https://github.com/travco/rephraser)
 - [caeksec/rules](https://github.com/caeksec/rules)
+- [Namechk](https://namechk.com/)
+- [IntelBase](https://intelbase.is/)
 
 ---
 
