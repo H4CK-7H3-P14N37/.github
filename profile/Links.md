@@ -37,6 +37,7 @@
 ## 🕵️ OSINT & Reconnaissance
 - [IntelOwl](https://github.com/intelowlproject/IntelOwl)
 - [PhantomSec - OSINT & Security Toolset](https://phantomsec.tools)
+- [UserSearch](https://usersearch.com/) - Freemium username, email and phone research with public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
 - [amass](https://github.com/owasp-amass/amass)
 - [msftrecon](https://github.com/Arcanum-Sec/msftrecon)
 - [rmml](https://github.com/LivingInSyn/RMML)
